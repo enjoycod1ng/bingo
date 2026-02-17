@@ -1,0 +1,30 @@
+﻿{
+  "ShowConsoleLog": 1,
+  "ShowConsoleWarn": 1,
+  "ShowConsoleError": 1,
+  "SupportLanguage": ["es", "en"],
+  "Language": "es",
+  "NumberFormat": "EN",
+  "IsUseCheatKey": false,
+  "EnableGuestMode": true,
+  "ErrorMsgVersion": "1",
+  "GameMsgVersion": "1",
+  "CDN_HOST": "localhost:8080",
+  "KioskDEVs": [],
+  "Modules": {
+    "Lobby": {
+      "Path": "/SSLobby/",
+      "Version": "m4398.3",
+      "FileName": "web-mobile/assets/main/index.js",
+      "ServerHOST": "localhost:8080",
+      "Dependency": {}
+    },
+    "S134-MexicoBingo": {
+      "Path": "/Game/S134-MexicoBingo/",
+      "Version": "7499.0",
+      "FileName": "web-mobile/index.html",
+      "ServerHOST": "localhost:8080",
+      "Dependency": {}
+    }
+  }
+}

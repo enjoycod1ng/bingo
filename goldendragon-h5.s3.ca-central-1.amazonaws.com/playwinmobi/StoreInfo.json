@@ -1,0 +1,15 @@
+{
+    "hintMinium": 100,
+    "default": {
+        "facebookLink": "https://www.facebook.com/profile.php?id=61558823971993"
+    },
+    "list": [
+        {
+            "kioskId": "2975432",
+            "whatsAppLink": "https://wa.me/525527274091",
+            "telegramLink": "https://t.me/CHRISMO_VIDEOJUEGOS",
+            "facebookLink": "https://www.facebook.com/profile.php?id=61558823971993",
+            "type": 2
+        }
+    ]
+}

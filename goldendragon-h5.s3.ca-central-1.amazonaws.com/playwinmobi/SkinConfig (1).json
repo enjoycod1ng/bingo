@@ -1,0 +1,2451 @@
+{
+    "default": {
+        "LobbyMgr": [
+            "AccountPage"
+        ],
+        "Lobby": [
+            "DownBar",
+            "TopBar",
+            "Purchase",
+            "JPReward",
+            "SystemBackground"
+        ],
+        "Game": [
+            "Profile",
+            "Purchase",
+            "JPReward",
+            "SystemBackground"
+        ],
+        "Slot": [
+            "SlotCommonUI"
+        ],
+        "AccountPage": {
+            "bundle_name": "AccountPage",
+            "prefab_name_horizontal": "AccountPageMgr",
+            "prefab_name_vertical": "AccountPageMgr",
+            "layer_name": "AccountPageMgr",
+            "component": "AccountPageMgr"
+        },
+        "DownBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DownBarMgr_playwinmobi",
+            "prefab_name_vertical": "DownBarMgr_playwinmobi",
+            "layer_name": "DownBar",
+            "component": "DownBar"
+        },
+        "TopBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "TopBarMgr",
+            "layer_name": "TopBar",
+            "component": "TopBar"
+        },
+        "Profile": {
+            "bundle_name": "Profile",
+            "prefab_name_horizontal": "Profile",
+            "prefab_name_vertical": "ProfileVertical",
+            "layer_name": "Profile",
+            "component": "Profile"
+        },
+        "Purchase": {
+            "bundle_name": "Purchase",
+            "prefab_name_horizontal": "playgdPurchase",
+            "prefab_name_vertical": "playgdPurchaseVertical",
+            "layer_name": "Purchase",
+            "component": "Purchase"
+        },
+        "JPReward": {
+            "bundle_name": "JPReward",
+            "prefab_name_horizontal": "esJPReward",
+            "prefab_name_vertical": "playgdJPRewardVertical",
+            "layer_name": "JPReward",
+            "component": "JPReward"
+        },
+        "SystemBackground": {
+            "bundle_name": "SystemBackground",
+            "prefab_name_horizontal": "playgdSystemBackground",
+            "prefab_name_vertical": "playgdSystemBackgroundVertical",
+            "layer_name": "SystemBackground",
+            "component": "SystemBackground"
+        },
+        "SlotCommonUI": {
+            "bundle_name": "SlotCommonUI",
+            "prefab_name_horizontal": "playgdCommonRoot",
+            "prefab_name_vertical": "playgdCommonRootVertical",
+            "layer_name": "SlotCommonUI",
+            "component": "SlotCommonUI"
+        },
+        "BuyBonus": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonus",
+            "prefab_name_vertical": "playgdBuyBonus",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusTwo": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonusTwo",
+            "prefab_name_vertical": "playgdBuyBonusTwo_V",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusFlagMgr": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "BuyBonusFlagMgr",
+            "layer_name": "LoadRes",
+            "component": "BuyBonusFlagMgr"
+        },
+        "DailyFree": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFree",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "DailyFreeIcon": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFreeIcon",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "BulletinBoard": {
+            "bundle_name": "BulletinBoard",
+            "prefab_name_horizontal": "BulletinBoard",
+            "layer_name": "BulletinBoard",
+            "component": "BulletinBoard"
+        },
+        "SessionBonusMgr": {
+            "bundle_name": "SessionBonusMgr",
+            "prefab_name_horizontal": "SessionBonusMgr",
+            "layer_name": "SessionBonusMgr",
+            "component": "SessionBonusMgr"
+        },
+        "RankBonus": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "RankBonus_H",
+            "prefab_name_vertical": "RankBonus_V",
+            "layer_name": "LoadRes",
+            "component": "RankBonus"
+        },
+        "OceanHeart": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "OceanHeart",
+            "layer_name": "LoadRes",
+            "component": "OceanHeart"
+        },
+        "PuzzleEgg": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "PuzzleEgg",
+            "layer_name": "LoadRes",
+            "component": "PuzzleEgg"
+        },
+        "DropEggNormal": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggNormal",
+            "component": "DropEggNormal"
+        },
+        "DropEggClassic": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggClassic",
+            "component": "DropEggClassic"
+        },
+        "DropEggLegend": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggLegend",
+            "component": "DropEggLegend"
+        },
+        "PuzzleEggIconFlag": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "PuzzleEggOther/IconFlag",
+            "component": "PuzzleEggIconFlag"
+        },
+        "ExtraFree": {
+            "bundle_name": "ExtraFree",
+            "prefab_name_horizontal": "ExtraFree",
+            "component": "ExtraFree"
+        },
+        "QuestSystem": {
+            "bundle_name": "QuestSystem",
+            "prefab_name_horizontal": "QuestSystem",
+            "layer_name": "LoadRes",
+            "component": "QuestSystem"
+        },
+        "LuckyShop": {
+            "bundle_name": "LuckyShop",
+            "prefab_name_horizontal": "LuckyShop",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "ReferralCode": {
+            "bundle_name": "ReferralCode",
+            "prefab_name_horizontal": "ReferralCode",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "WheelOfFun": {
+            "bundle_name": "WheelOfFun",
+            "prefab_name_horizontal": "Prefab/WheelTool",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "EmailBonus": {
+            "bundle_name": "EmailBonus",
+            "prefab_name_horizontal": "EmailBonus",
+            "layer_name": "LoadRes",
+            "component": ""
+        }
+    },
+    "patrick": {
+        "LobbyMgr": [
+            "BuyBonusFlagMgr",
+            "DailyFree",
+            "DailyFreeIcon",
+            "ReferralCode",
+            "QuestSystem",
+            "EmailBonus"
+        ],
+        "Lobby": [
+            "Background",
+            "DownBar",
+            "TopBar",
+            "Profile",
+            "BulletinBoard",
+            "SessionBonusMgr",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "LuckyShop",
+            "WheelOfFun"
+        ],
+        "Game": [
+            "Profile",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "QuestSystem"
+        ],
+        "Slot": [
+            "SlotCommonUI"
+        ],
+        "Background": {
+            "bundle_name": "Skin_Patrick",
+            "prefab_name_horizontal": "Background",
+            "layer_name": "Background",
+            "component": ""
+        },
+        "DownBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DownBarMgr",
+            "prefab_name_vertical": "DownBarMgr",
+            "layer_name": "DownBar",
+            "component": "DownBar"
+        },
+        "TopBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "TopBarMgr",
+            "layer_name": "TopBar",
+            "component": "TopBar"
+        },
+        "Profile": {
+            "bundle_name": "Profile",
+            "prefab_name_horizontal": "Profile",
+            "prefab_name_vertical": "ProfileVertical",
+            "layer_name": "Profile",
+            "component": "Profile"
+        },
+        "Purchase": {
+            "bundle_name": "Purchase",
+            "prefab_name_horizontal": "playgdPurchase",
+            "prefab_name_vertical": "playgdPurchaseVertical",
+            "layer_name": "Purchase",
+            "component": "Purchase"
+        },
+        "JPReward": {
+            "bundle_name": "JPReward",
+            "prefab_name_horizontal": "playgdJPReward",
+            "prefab_name_vertical": "playgdJPRewardVertical",
+            "layer_name": "JPReward",
+            "component": "JPReward"
+        },
+        "SystemBackground": {
+            "bundle_name": "SystemBackground",
+            "prefab_name_horizontal": "playgdSystemBackground",
+            "prefab_name_vertical": "playgdSystemBackgroundVertical",
+            "layer_name": "SystemBackground",
+            "component": "SystemBackground"
+        },
+        "SlotCommonUI": {
+            "bundle_name": "SlotCommonUI",
+            "prefab_name_horizontal": "playgdCommonRoot",
+            "prefab_name_vertical": "playgdCommonRootVertical",
+            "layer_name": "SlotCommonUI",
+            "component": "SlotCommonUI"
+        },
+        "BuyBonus": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonus",
+            "prefab_name_vertical": "playgdBuyBonus",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusTwo": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonusTwo",
+            "prefab_name_vertical": "playgdBuyBonusTwo_V",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusFlagMgr": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "BuyBonusFlagMgr",
+            "layer_name": "LoadRes",
+            "component": "BuyBonusFlagMgr"
+        },
+        "DailyFree": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFree",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "DailyFreeIcon": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFreeIcon",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "BulletinBoard": {
+            "bundle_name": "BulletinBoard",
+            "prefab_name_horizontal": "BulletinBoard",
+            "layer_name": "BulletinBoard",
+            "component": "BulletinBoard"
+        },
+        "SessionBonusMgr": {
+            "bundle_name": "SessionBonusMgr",
+            "prefab_name_horizontal": "SessionBonusMgr",
+            "layer_name": "SessionBonusMgr",
+            "component": "SessionBonusMgr"
+        },
+        "RankBonus": {
+            "bundle_name": "Skin_Patrick",
+            "prefab_name_horizontal": "RankBonus_H",
+            "prefab_name_vertical": "RankBonus_V",
+            "layer_name": "LoadRes",
+            "component": "RankBonus"
+        },
+        "OceanHeart": {
+            "bundle_name": "Skin_Patrick",
+            "prefab_name_horizontal": "OceanHeart",
+            "layer_name": "LoadRes",
+            "component": "OceanHeart"
+        },
+        "PuzzleEgg": {
+            "bundle_name": "Skin_Patrick",
+            "prefab_name_horizontal": "PuzzleEgg",
+            "layer_name": "LoadRes",
+            "component": "PuzzleEgg"
+        },
+        "DropEggNormal": {
+            "bundle_name": "Skin_Patrick",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggNormal",
+            "component": "DropEggNormal"
+        },
+        "DropEggClassic": {
+            "bundle_name": "Skin_Patrick",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggClassic",
+            "component": "DropEggClassic"
+        },
+        "DropEggLegend": {
+            "bundle_name": "Skin_Patrick",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggLegend",
+            "component": "DropEggLegend"
+        },
+        "PuzzleEggIconFlag": {
+            "bundle_name": "Skin_Patrick",
+            "prefab_name_horizontal": "PuzzleEggOther/IconFlag",
+            "component": "PuzzleEggIconFlag"
+        },
+        "ExtraFree": {
+            "bundle_name": "ExtraFree",
+            "prefab_name_horizontal": "ExtraFree",
+            "component": "ExtraFree"
+        },
+        "QuestSystem": {
+            "bundle_name": "QuestSystem",
+            "prefab_name_horizontal": "QuestSystem",
+            "layer_name": "LoadRes",
+            "component": "QuestSystem"
+        },
+        "LuckyShop": {
+            "bundle_name": "LuckyShop",
+            "prefab_name_horizontal": "LuckyShop",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "ReferralCode": {
+            "bundle_name": "ReferralCode",
+            "prefab_name_horizontal": "ReferralCode",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "WheelOfFun": {
+            "bundle_name": "WheelOfFun",
+            "prefab_name_horizontal": "Prefab/WheelTool",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "EmailBonus": {
+            "bundle_name": "EmailBonus",
+            "prefab_name_horizontal": "EmailBonus",
+            "layer_name": "LoadRes",
+            "component": ""
+        }
+    },
+    "easter": {
+        "LobbyMgr": [
+            "BuyBonusFlagMgr",
+            "DailyFree",
+            "DailyFreeIcon",
+            "ReferralCode",
+            "QuestSystem",
+            "EmailBonus"
+        ],
+        "Lobby": [
+            "Background",
+            "DownBar",
+            "TopBar",
+            "Profile",
+            "BulletinBoard",
+            "SessionBonusMgr",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "LuckyShop",
+            "WheelOfFun"
+        ],
+        "Game": [
+            "Profile",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "QuestSystem"
+        ],
+        "Slot": [
+            "SlotCommonUI"
+        ],
+        "Background": {
+            "bundle_name": "Skin_Easter",
+            "prefab_name_horizontal": "Background",
+            "layer_name": "Background",
+            "component": ""
+        },
+        "DownBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DownBarMgr",
+            "prefab_name_vertical": "DownBarMgr",
+            "layer_name": "DownBar",
+            "component": "DownBar"
+        },
+        "TopBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "TopBarMgr",
+            "layer_name": "TopBar",
+            "component": "TopBar"
+        },
+        "Profile": {
+            "bundle_name": "Profile",
+            "prefab_name_horizontal": "Profile",
+            "prefab_name_vertical": "ProfileVertical",
+            "layer_name": "Profile",
+            "component": "Profile"
+        },
+        "Purchase": {
+            "bundle_name": "Purchase",
+            "prefab_name_horizontal": "playgdPurchase",
+            "prefab_name_vertical": "playgdPurchaseVertical",
+            "layer_name": "Purchase",
+            "component": "Purchase"
+        },
+        "JPReward": {
+            "bundle_name": "JPReward",
+            "prefab_name_horizontal": "playgdJPReward",
+            "prefab_name_vertical": "playgdJPRewardVertical",
+            "layer_name": "JPReward",
+            "component": "JPReward"
+        },
+        "SystemBackground": {
+            "bundle_name": "SystemBackground",
+            "prefab_name_horizontal": "playgdSystemBackground",
+            "prefab_name_vertical": "playgdSystemBackgroundVertical",
+            "layer_name": "SystemBackground",
+            "component": "SystemBackground"
+        },
+        "SlotCommonUI": {
+            "bundle_name": "SlotCommonUI",
+            "prefab_name_horizontal": "playgdCommonRoot",
+            "prefab_name_vertical": "playgdCommonRootVertical",
+            "layer_name": "SlotCommonUI",
+            "component": "SlotCommonUI"
+        },
+        "BuyBonus": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonus",
+            "prefab_name_vertical": "playgdBuyBonus",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusTwo": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonusTwo",
+            "prefab_name_vertical": "playgdBuyBonusTwo_V",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusFlagMgr": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "BuyBonusFlagMgr",
+            "layer_name": "LoadRes",
+            "component": "BuyBonusFlagMgr"
+        },
+        "DailyFree": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFree",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "DailyFreeIcon": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFreeIcon",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "BulletinBoard": {
+            "bundle_name": "BulletinBoard",
+            "prefab_name_horizontal": "BulletinBoard",
+            "layer_name": "BulletinBoard",
+            "component": "BulletinBoard"
+        },
+        "SessionBonusMgr": {
+            "bundle_name": "SessionBonusMgr",
+            "prefab_name_horizontal": "SessionBonusMgr",
+            "layer_name": "SessionBonusMgr",
+            "component": "SessionBonusMgr"
+        },
+        "RankBonus": {
+            "bundle_name": "Skin_Easter",
+            "prefab_name_horizontal": "RankBonus_H",
+            "prefab_name_vertical": "RankBonus_V",
+            "layer_name": "LoadRes",
+            "component": "RankBonus"
+        },
+        "OceanHeart": {
+            "bundle_name": "Skin_Easter",
+            "prefab_name_horizontal": "OceanHeart",
+            "layer_name": "LoadRes",
+            "component": "OceanHeart"
+        },
+        "PuzzleEgg": {
+            "bundle_name": "Skin_Easter",
+            "prefab_name_horizontal": "PuzzleEgg",
+            "layer_name": "LoadRes",
+            "component": "PuzzleEgg"
+        },
+        "DropEggNormal": {
+            "bundle_name": "Skin_Easter",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggNormal",
+            "component": "DropEggNormal"
+        },
+        "DropEggClassic": {
+            "bundle_name": "Skin_Easter",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggClassic",
+            "component": "DropEggClassic"
+        },
+        "DropEggLegend": {
+            "bundle_name": "Skin_Easter",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggLegend",
+            "component": "DropEggLegend"
+        },
+        "PuzzleEggIconFlag": {
+            "bundle_name": "Skin_Easter",
+            "prefab_name_horizontal": "PuzzleEggOther/IconFlag",
+            "component": "PuzzleEggIconFlag"
+        },
+        "ExtraFree": {
+            "bundle_name": "ExtraFree",
+            "prefab_name_horizontal": "ExtraFree",
+            "component": "ExtraFree"
+        },
+        "QuestSystem": {
+            "bundle_name": "QuestSystem",
+            "prefab_name_horizontal": "QuestSystem",
+            "layer_name": "LoadRes",
+            "component": "QuestSystem"
+        },
+        "LuckyShop": {
+            "bundle_name": "LuckyShop",
+            "prefab_name_horizontal": "LuckyShop",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "ReferralCode": {
+            "bundle_name": "ReferralCode",
+            "prefab_name_horizontal": "ReferralCode",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "WheelOfFun": {
+            "bundle_name": "WheelOfFun",
+            "prefab_name_horizontal": "Prefab/WheelTool",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "EmailBonus": {
+            "bundle_name": "EmailBonus",
+            "prefab_name_horizontal": "EmailBonus",
+            "layer_name": "LoadRes",
+            "component": ""
+        }
+    },
+    "memorial": {
+        "LobbyMgr": [
+            "BuyBonusFlagMgr",
+            "DailyFree",
+            "DailyFreeIcon",
+            "ReferralCode",
+            "QuestSystem",
+            "EmailBonus"
+        ],
+        "Lobby": [
+            "Background",
+            "DownBar",
+            "TopBar",
+            "Profile",
+            "BulletinBoard",
+            "SessionBonusMgr",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "LuckyShop",
+            "WheelOfFun"
+        ],
+        "Game": [
+            "Profile",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "QuestSystem"
+        ],
+        "Slot": [
+            "SlotCommonUI"
+        ],
+        "Background": {
+            "bundle_name": "Skin_Memorial",
+            "prefab_name_horizontal": "Background",
+            "layer_name": "Background",
+            "component": ""
+        },
+        "DownBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DownBarMgr",
+            "prefab_name_vertical": "DownBarMgr",
+            "layer_name": "DownBar",
+            "component": "DownBar"
+        },
+        "TopBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "TopBarMgr",
+            "layer_name": "TopBar",
+            "component": "TopBar"
+        },
+        "Profile": {
+            "bundle_name": "Profile",
+            "prefab_name_horizontal": "Profile",
+            "prefab_name_vertical": "ProfileVertical",
+            "layer_name": "Profile",
+            "component": "Profile"
+        },
+        "Purchase": {
+            "bundle_name": "Purchase",
+            "prefab_name_horizontal": "playgdPurchase",
+            "prefab_name_vertical": "playgdPurchaseVertical",
+            "layer_name": "Purchase",
+            "component": "Purchase"
+        },
+        "JPReward": {
+            "bundle_name": "JPReward",
+            "prefab_name_horizontal": "playgdJPReward",
+            "prefab_name_vertical": "playgdJPRewardVertical",
+            "layer_name": "JPReward",
+            "component": "JPReward"
+        },
+        "SystemBackground": {
+            "bundle_name": "SystemBackground",
+            "prefab_name_horizontal": "playgdSystemBackground",
+            "prefab_name_vertical": "playgdSystemBackgroundVertical",
+            "layer_name": "SystemBackground",
+            "component": "SystemBackground"
+        },
+        "SlotCommonUI": {
+            "bundle_name": "SlotCommonUI",
+            "prefab_name_horizontal": "playgdCommonRoot",
+            "prefab_name_vertical": "playgdCommonRootVertical",
+            "layer_name": "SlotCommonUI",
+            "component": "SlotCommonUI"
+        },
+        "BuyBonus": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonus",
+            "prefab_name_vertical": "playgdBuyBonus",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusTwo": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonusTwo",
+            "prefab_name_vertical": "playgdBuyBonusTwo_V",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusFlagMgr": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "BuyBonusFlagMgr",
+            "layer_name": "LoadRes",
+            "component": "BuyBonusFlagMgr"
+        },
+        "DailyFree": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFree",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "DailyFreeIcon": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFreeIcon",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "BulletinBoard": {
+            "bundle_name": "BulletinBoard",
+            "prefab_name_horizontal": "BulletinBoard",
+            "layer_name": "BulletinBoard",
+            "component": "BulletinBoard"
+        },
+        "SessionBonusMgr": {
+            "bundle_name": "SessionBonusMgr",
+            "prefab_name_horizontal": "SessionBonusMgr",
+            "layer_name": "SessionBonusMgr",
+            "component": "SessionBonusMgr"
+        },
+        "RankBonus": {
+            "bundle_name": "Skin_Memorial",
+            "prefab_name_horizontal": "RankBonus_H",
+            "prefab_name_vertical": "RankBonus_V",
+            "layer_name": "LoadRes",
+            "component": "RankBonus"
+        },
+        "OceanHeart": {
+            "bundle_name": "Skin_Memorial",
+            "prefab_name_horizontal": "OceanHeart",
+            "layer_name": "LoadRes",
+            "component": "OceanHeart"
+        },
+        "PuzzleEgg": {
+            "bundle_name": "Skin_Memorial",
+            "prefab_name_horizontal": "PuzzleEgg",
+            "layer_name": "LoadRes",
+            "component": "PuzzleEgg"
+        },
+        "DropEggNormal": {
+            "bundle_name": "Skin_Memorial",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggNormal",
+            "component": "DropEggNormal"
+        },
+        "DropEggClassic": {
+            "bundle_name": "Skin_Memorial",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggClassic",
+            "component": "DropEggClassic"
+        },
+        "DropEggLegend": {
+            "bundle_name": "Skin_Memorial",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggLegend",
+            "component": "DropEggLegend"
+        },
+        "PuzzleEggIconFlag": {
+            "bundle_name": "Skin_Memorial",
+            "prefab_name_horizontal": "PuzzleEggOther/IconFlag",
+            "component": "PuzzleEggIconFlag"
+        },
+        "ExtraFree": {
+            "bundle_name": "ExtraFree",
+            "prefab_name_horizontal": "ExtraFree",
+            "component": "ExtraFree"
+        },
+        "QuestSystem": {
+            "bundle_name": "QuestSystem",
+            "prefab_name_horizontal": "QuestSystem",
+            "layer_name": "LoadRes",
+            "component": "QuestSystem"
+        },
+        "LuckyShop": {
+            "bundle_name": "LuckyShop",
+            "prefab_name_horizontal": "LuckyShop",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "ReferralCode": {
+            "bundle_name": "ReferralCode",
+            "prefab_name_horizontal": "ReferralCode",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "WheelOfFun": {
+            "bundle_name": "WheelOfFun",
+            "prefab_name_horizontal": "Prefab/WheelTool",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "EmailBonus": {
+            "bundle_name": "EmailBonus",
+            "prefab_name_horizontal": "EmailBonus",
+            "layer_name": "LoadRes",
+            "component": ""
+        }
+    },
+    "father": {
+        "LobbyMgr": [
+            "BuyBonusFlagMgr",
+            "DailyFree",
+            "DailyFreeIcon",
+            "ReferralCode",
+            "QuestSystem",
+            "EmailBonus"
+        ],
+        "Lobby": [
+            "Background",
+            "DownBar",
+            "TopBar",
+            "Profile",
+            "BulletinBoard",
+            "SessionBonusMgr",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "LuckyShop",
+            "WheelOfFun"
+        ],
+        "Game": [
+            "Profile",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "QuestSystem"
+        ],
+        "Slot": [
+            "SlotCommonUI"
+        ],
+        "Background": {
+            "bundle_name": "Skin_Father",
+            "prefab_name_horizontal": "Background",
+            "layer_name": "Background",
+            "component": ""
+        },
+        "DownBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DownBarMgr",
+            "prefab_name_vertical": "DownBarMgr",
+            "layer_name": "DownBar",
+            "component": "DownBar"
+        },
+        "TopBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "TopBarMgr",
+            "layer_name": "TopBar",
+            "component": "TopBar"
+        },
+        "Profile": {
+            "bundle_name": "Profile",
+            "prefab_name_horizontal": "Profile",
+            "prefab_name_vertical": "ProfileVertical",
+            "layer_name": "Profile",
+            "component": "Profile"
+        },
+        "Purchase": {
+            "bundle_name": "Purchase",
+            "prefab_name_horizontal": "playgdPurchase",
+            "prefab_name_vertical": "playgdPurchaseVertical",
+            "layer_name": "Purchase",
+            "component": "Purchase"
+        },
+        "JPReward": {
+            "bundle_name": "JPReward",
+            "prefab_name_horizontal": "playgdJPReward",
+            "prefab_name_vertical": "playgdJPRewardVertical",
+            "layer_name": "JPReward",
+            "component": "JPReward"
+        },
+        "SystemBackground": {
+            "bundle_name": "SystemBackground",
+            "prefab_name_horizontal": "playgdSystemBackground",
+            "prefab_name_vertical": "playgdSystemBackgroundVertical",
+            "layer_name": "SystemBackground",
+            "component": "SystemBackground"
+        },
+        "SlotCommonUI": {
+            "bundle_name": "SlotCommonUI",
+            "prefab_name_horizontal": "playgdCommonRoot",
+            "prefab_name_vertical": "playgdCommonRootVertical",
+            "layer_name": "SlotCommonUI",
+            "component": "SlotCommonUI"
+        },
+        "BuyBonus": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonus",
+            "prefab_name_vertical": "playgdBuyBonus",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusTwo": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonusTwo",
+            "prefab_name_vertical": "playgdBuyBonusTwo_V",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusFlagMgr": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "BuyBonusFlagMgr",
+            "layer_name": "LoadRes",
+            "component": "BuyBonusFlagMgr"
+        },
+        "DailyFree": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFree",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "DailyFreeIcon": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFreeIcon",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "BulletinBoard": {
+            "bundle_name": "BulletinBoard",
+            "prefab_name_horizontal": "BulletinBoard",
+            "layer_name": "BulletinBoard",
+            "component": "BulletinBoard"
+        },
+        "SessionBonusMgr": {
+            "bundle_name": "SessionBonusMgr",
+            "prefab_name_horizontal": "SessionBonusMgr",
+            "layer_name": "SessionBonusMgr",
+            "component": "SessionBonusMgr"
+        },
+        "RankBonus": {
+            "bundle_name": "Skin_Father",
+            "prefab_name_horizontal": "RankBonus_H",
+            "prefab_name_vertical": "RankBonus_V",
+            "layer_name": "LoadRes",
+            "component": "RankBonus"
+        },
+        "OceanHeart": {
+            "bundle_name": "Skin_Father",
+            "prefab_name_horizontal": "OceanHeart",
+            "layer_name": "LoadRes",
+            "component": "OceanHeart"
+        },
+        "PuzzleEgg": {
+            "bundle_name": "Skin_Father",
+            "prefab_name_horizontal": "PuzzleEgg",
+            "layer_name": "LoadRes",
+            "component": "PuzzleEgg"
+        },
+        "DropEggNormal": {
+            "bundle_name": "Skin_Father",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggNormal",
+            "component": "DropEggNormal"
+        },
+        "DropEggClassic": {
+            "bundle_name": "Skin_Father",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggClassic",
+            "component": "DropEggClassic"
+        },
+        "DropEggLegend": {
+            "bundle_name": "Skin_Father",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggLegend",
+            "component": "DropEggLegend"
+        },
+        "PuzzleEggIconFlag": {
+            "bundle_name": "Skin_Father",
+            "prefab_name_horizontal": "PuzzleEggOther/IconFlag",
+            "component": "PuzzleEggIconFlag"
+        },
+        "ExtraFree": {
+            "bundle_name": "ExtraFree",
+            "prefab_name_horizontal": "ExtraFree",
+            "component": "ExtraFree"
+        },
+        "QuestSystem": {
+            "bundle_name": "QuestSystem",
+            "prefab_name_horizontal": "QuestSystem",
+            "layer_name": "LoadRes",
+            "component": "QuestSystem"
+        },
+        "LuckyShop": {
+            "bundle_name": "LuckyShop",
+            "prefab_name_horizontal": "LuckyShop",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "ReferralCode": {
+            "bundle_name": "ReferralCode",
+            "prefab_name_horizontal": "ReferralCode",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "WheelOfFun": {
+            "bundle_name": "WheelOfFun",
+            "prefab_name_horizontal": "Prefab/WheelTool",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "EmailBonus": {
+            "bundle_name": "EmailBonus",
+            "prefab_name_horizontal": "EmailBonus",
+            "layer_name": "LoadRes",
+            "component": ""
+        }
+    },
+    "74": {
+        "LobbyMgr": [
+            "BuyBonusFlagMgr",
+            "DailyFree",
+            "DailyFreeIcon",
+            "ReferralCode",
+            "QuestSystem",
+            "EmailBonus"
+        ],
+        "Lobby": [
+            "Background",
+            "DownBar",
+            "TopBar",
+            "Profile",
+            "BulletinBoard",
+            "SessionBonusMgr",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "LuckyShop",
+            "WheelOfFun"
+        ],
+        "Game": [
+            "Profile",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "QuestSystem"
+        ],
+        "Slot": [
+            "SlotCommonUI"
+        ],
+        "Background": {
+            "bundle_name": "Skin_74",
+            "prefab_name_horizontal": "Background",
+            "layer_name": "Background",
+            "component": ""
+        },
+        "DownBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DownBarMgr",
+            "prefab_name_vertical": "DownBarMgr",
+            "layer_name": "DownBar",
+            "component": "DownBar"
+        },
+        "TopBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "TopBarMgr",
+            "layer_name": "TopBar",
+            "component": "TopBar"
+        },
+        "Profile": {
+            "bundle_name": "Profile",
+            "prefab_name_horizontal": "Profile",
+            "prefab_name_vertical": "ProfileVertical",
+            "layer_name": "Profile",
+            "component": "Profile"
+        },
+        "Purchase": {
+            "bundle_name": "Purchase",
+            "prefab_name_horizontal": "playgdPurchase",
+            "prefab_name_vertical": "playgdPurchaseVertical",
+            "layer_name": "Purchase",
+            "component": "Purchase"
+        },
+        "JPReward": {
+            "bundle_name": "JPReward",
+            "prefab_name_horizontal": "playgdJPReward",
+            "prefab_name_vertical": "playgdJPRewardVertical",
+            "layer_name": "JPReward",
+            "component": "JPReward"
+        },
+        "SystemBackground": {
+            "bundle_name": "SystemBackground",
+            "prefab_name_horizontal": "playgdSystemBackground",
+            "prefab_name_vertical": "playgdSystemBackgroundVertical",
+            "layer_name": "SystemBackground",
+            "component": "SystemBackground"
+        },
+        "SlotCommonUI": {
+            "bundle_name": "SlotCommonUI",
+            "prefab_name_horizontal": "playgdCommonRoot",
+            "prefab_name_vertical": "playgdCommonRootVertical",
+            "layer_name": "SlotCommonUI",
+            "component": "SlotCommonUI"
+        },
+        "BuyBonus": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonus",
+            "prefab_name_vertical": "playgdBuyBonus",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusTwo": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonusTwo",
+            "prefab_name_vertical": "playgdBuyBonusTwo_V",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusFlagMgr": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "BuyBonusFlagMgr",
+            "layer_name": "LoadRes",
+            "component": "BuyBonusFlagMgr"
+        },
+        "DailyFree": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFree",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "DailyFreeIcon": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFreeIcon",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "BulletinBoard": {
+            "bundle_name": "BulletinBoard",
+            "prefab_name_horizontal": "BulletinBoard",
+            "layer_name": "BulletinBoard",
+            "component": "BulletinBoard"
+        },
+        "SessionBonusMgr": {
+            "bundle_name": "SessionBonusMgr",
+            "prefab_name_horizontal": "SessionBonusMgr",
+            "layer_name": "SessionBonusMgr",
+            "component": "SessionBonusMgr"
+        },
+        "RankBonus": {
+            "bundle_name": "Skin_74",
+            "prefab_name_horizontal": "RankBonus_H",
+            "prefab_name_vertical": "RankBonus_V",
+            "layer_name": "LoadRes",
+            "component": "RankBonus"
+        },
+        "OceanHeart": {
+            "bundle_name": "Skin_74",
+            "prefab_name_horizontal": "OceanHeart",
+            "layer_name": "LoadRes",
+            "component": "OceanHeart"
+        },
+        "PuzzleEgg": {
+            "bundle_name": "Skin_74",
+            "prefab_name_horizontal": "PuzzleEgg",
+            "layer_name": "LoadRes",
+            "component": "PuzzleEgg"
+        },
+        "DropEggNormal": {
+            "bundle_name": "Skin_74",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggNormal",
+            "component": "DropEggNormal"
+        },
+        "DropEggClassic": {
+            "bundle_name": "Skin_74",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggClassic",
+            "component": "DropEggClassic"
+        },
+        "DropEggLegend": {
+            "bundle_name": "Skin_74",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggLegend",
+            "component": "DropEggLegend"
+        },
+        "PuzzleEggIconFlag": {
+            "bundle_name": "Skin_74",
+            "prefab_name_horizontal": "PuzzleEggOther/IconFlag",
+            "component": "PuzzleEggIconFlag"
+        },
+        "ExtraFree": {
+            "bundle_name": "ExtraFree",
+            "prefab_name_horizontal": "ExtraFree",
+            "component": "ExtraFree"
+        },
+        "QuestSystem": {
+            "bundle_name": "QuestSystem",
+            "prefab_name_horizontal": "QuestSystem",
+            "layer_name": "LoadRes",
+            "component": "QuestSystem"
+        },
+        "LuckyShop": {
+            "bundle_name": "LuckyShop",
+            "prefab_name_horizontal": "LuckyShop",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "ReferralCode": {
+            "bundle_name": "ReferralCode",
+            "prefab_name_horizontal": "ReferralCode",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "WheelOfFun": {
+            "bundle_name": "WheelOfFun",
+            "prefab_name_horizontal": "Prefab/WheelTool",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "EmailBonus": {
+            "bundle_name": "EmailBonus",
+            "prefab_name_horizontal": "EmailBonus",
+            "layer_name": "LoadRes",
+            "component": ""
+        }
+    },
+    "labor": {
+        "LobbyMgr": [
+            "BuyBonusFlagMgr",
+            "DailyFree",
+            "DailyFreeIcon",
+            "ReferralCode",
+            "QuestSystem",
+            "EmailBonus"
+        ],
+        "Lobby": [
+            "Background",
+            "DownBar",
+            "TopBar",
+            "Profile",
+            "BulletinBoard",
+            "SessionBonusMgr",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "LuckyShop",
+            "WheelOfFun"
+        ],
+        "Game": [
+            "Profile",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "QuestSystem"
+        ],
+        "Slot": [
+            "SlotCommonUI"
+        ],
+        "Background": {
+            "bundle_name": "Skin_Labor",
+            "prefab_name_horizontal": "Background",
+            "layer_name": "Background",
+            "component": ""
+        },
+        "DownBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DownBarMgr",
+            "prefab_name_vertical": "DownBarMgr",
+            "layer_name": "DownBar",
+            "component": "DownBar"
+        },
+        "TopBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "TopBarMgr",
+            "layer_name": "TopBar",
+            "component": "TopBar"
+        },
+        "Profile": {
+            "bundle_name": "Profile",
+            "prefab_name_horizontal": "Profile",
+            "prefab_name_vertical": "ProfileVertical",
+            "layer_name": "Profile",
+            "component": "Profile"
+        },
+        "Purchase": {
+            "bundle_name": "Purchase",
+            "prefab_name_horizontal": "playgdPurchase",
+            "prefab_name_vertical": "playgdPurchaseVertical",
+            "layer_name": "Purchase",
+            "component": "Purchase"
+        },
+        "JPReward": {
+            "bundle_name": "JPReward",
+            "prefab_name_horizontal": "playgdJPReward",
+            "prefab_name_vertical": "playgdJPRewardVertical",
+            "layer_name": "JPReward",
+            "component": "JPReward"
+        },
+        "SystemBackground": {
+            "bundle_name": "SystemBackground",
+            "prefab_name_horizontal": "playgdSystemBackground",
+            "prefab_name_vertical": "playgdSystemBackgroundVertical",
+            "layer_name": "SystemBackground",
+            "component": "SystemBackground"
+        },
+        "SlotCommonUI": {
+            "bundle_name": "SlotCommonUI",
+            "prefab_name_horizontal": "playgdCommonRoot",
+            "prefab_name_vertical": "playgdCommonRootVertical",
+            "layer_name": "SlotCommonUI",
+            "component": "SlotCommonUI"
+        },
+        "BuyBonus": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonus",
+            "prefab_name_vertical": "playgdBuyBonus",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusTwo": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonusTwo",
+            "prefab_name_vertical": "playgdBuyBonusTwo_V",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusFlagMgr": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "BuyBonusFlagMgr",
+            "layer_name": "LoadRes",
+            "component": "BuyBonusFlagMgr"
+        },
+        "DailyFree": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFree",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "DailyFreeIcon": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFreeIcon",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "BulletinBoard": {
+            "bundle_name": "BulletinBoard",
+            "prefab_name_horizontal": "BulletinBoard",
+            "layer_name": "BulletinBoard",
+            "component": "BulletinBoard"
+        },
+        "SessionBonusMgr": {
+            "bundle_name": "SessionBonusMgr",
+            "prefab_name_horizontal": "SessionBonusMgr",
+            "layer_name": "SessionBonusMgr",
+            "component": "SessionBonusMgr"
+        },
+        "RankBonus": {
+            "bundle_name": "Skin_Labor",
+            "prefab_name_horizontal": "RankBonus_H",
+            "prefab_name_vertical": "RankBonus_V",
+            "layer_name": "LoadRes",
+            "component": "RankBonus"
+        },
+        "OceanHeart": {
+            "bundle_name": "Skin_Labor",
+            "prefab_name_horizontal": "OceanHeart",
+            "layer_name": "LoadRes",
+            "component": "OceanHeart"
+        },
+        "PuzzleEgg": {
+            "bundle_name": "Skin_Labor",
+            "prefab_name_horizontal": "PuzzleEgg",
+            "layer_name": "LoadRes",
+            "component": "PuzzleEgg"
+        },
+        "DropEggNormal": {
+            "bundle_name": "Skin_Labor",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggNormal",
+            "component": "DropEggNormal"
+        },
+        "DropEggClassic": {
+            "bundle_name": "Skin_Labor",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggClassic",
+            "component": "DropEggClassic"
+        },
+        "DropEggLegend": {
+            "bundle_name": "Skin_Labor",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggLegend",
+            "component": "DropEggLegend"
+        },
+        "PuzzleEggIconFlag": {
+            "bundle_name": "Skin_Labor",
+            "prefab_name_horizontal": "PuzzleEggOther/IconFlag",
+            "component": "PuzzleEggIconFlag"
+        },
+        "ExtraFree": {
+            "bundle_name": "ExtraFree",
+            "prefab_name_horizontal": "ExtraFree",
+            "component": "ExtraFree"
+        },
+        "QuestSystem": {
+            "bundle_name": "QuestSystem",
+            "prefab_name_horizontal": "QuestSystem",
+            "layer_name": "LoadRes",
+            "component": "QuestSystem"
+        },
+        "LuckyShop": {
+            "bundle_name": "LuckyShop",
+            "prefab_name_horizontal": "LuckyShop",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "ReferralCode": {
+            "bundle_name": "ReferralCode",
+            "prefab_name_horizontal": "ReferralCode",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "WheelOfFun": {
+            "bundle_name": "WheelOfFun",
+            "prefab_name_horizontal": "Prefab/WheelTool",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "EmailBonus": {
+            "bundle_name": "EmailBonus",
+            "prefab_name_horizontal": "EmailBonus",
+            "layer_name": "LoadRes",
+            "component": ""
+        }
+    },
+    "halloween": {
+        "LobbyMgr": [
+            "BuyBonusFlagMgr",
+            "DailyFree",
+            "DailyFreeIcon",
+            "ReferralCode",
+            "QuestSystem",
+            "EmailBonus"
+        ],
+        "Lobby": [
+            "Background",
+            "DownBar",
+            "TopBar",
+            "Profile",
+            "BulletinBoard",
+            "SessionBonusMgr",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "LuckyShop",
+            "WheelOfFun"
+        ],
+        "Game": [
+            "Profile",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "QuestSystem"
+        ],
+        "Slot": [
+            "SlotCommonUI"
+        ],
+        "Background": {
+            "bundle_name": "Skin_Halloween",
+            "prefab_name_horizontal": "Background",
+            "layer_name": "Background",
+            "component": ""
+        },
+        "DownBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DownBarMgr",
+            "prefab_name_vertical": "DownBarMgr",
+            "layer_name": "DownBar",
+            "component": "DownBar"
+        },
+        "TopBar": {
+            "bundle_name": "Skin_Halloween",
+            "prefab_name_horizontal": "TopBarMgr",
+            "layer_name": "TopBar",
+            "component": "TopBar"
+        },
+        "Profile": {
+            "bundle_name": "Profile",
+            "prefab_name_horizontal": "Profile",
+            "prefab_name_vertical": "ProfileVertical",
+            "layer_name": "Profile",
+            "component": "Profile"
+        },
+        "Purchase": {
+            "bundle_name": "Purchase",
+            "prefab_name_horizontal": "playgdPurchase",
+            "prefab_name_vertical": "playgdPurchaseVertical",
+            "layer_name": "Purchase",
+            "component": "Purchase"
+        },
+        "JPReward": {
+            "bundle_name": "JPReward",
+            "prefab_name_horizontal": "playgdJPReward",
+            "prefab_name_vertical": "playgdJPRewardVertical",
+            "layer_name": "JPReward",
+            "component": "JPReward"
+        },
+        "SystemBackground": {
+            "bundle_name": "SystemBackground",
+            "prefab_name_horizontal": "playgdSystemBackground",
+            "prefab_name_vertical": "playgdSystemBackgroundVertical",
+            "layer_name": "SystemBackground",
+            "component": "SystemBackground"
+        },
+        "SlotCommonUI": {
+            "bundle_name": "SlotCommonUI",
+            "prefab_name_horizontal": "playgdCommonRoot",
+            "prefab_name_vertical": "playgdCommonRootVertical",
+            "layer_name": "SlotCommonUI",
+            "component": "SlotCommonUI"
+        },
+        "BuyBonus": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonus",
+            "prefab_name_vertical": "playgdBuyBonus",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusTwo": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonusTwo",
+            "prefab_name_vertical": "playgdBuyBonusTwo_V",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusFlagMgr": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "BuyBonusFlagMgr",
+            "layer_name": "LoadRes",
+            "component": "BuyBonusFlagMgr"
+        },
+        "DailyFree": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFree",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "DailyFreeIcon": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFreeIcon",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "BulletinBoard": {
+            "bundle_name": "BulletinBoard",
+            "prefab_name_horizontal": "BulletinBoard",
+            "layer_name": "BulletinBoard",
+            "component": "BulletinBoard"
+        },
+        "SessionBonusMgr": {
+            "bundle_name": "SessionBonusMgr",
+            "prefab_name_horizontal": "SessionBonusMgr",
+            "layer_name": "SessionBonusMgr",
+            "component": "SessionBonusMgr"
+        },
+        "RankBonus": {
+            "bundle_name": "Skin_Halloween",
+            "prefab_name_horizontal": "RankBonus_H",
+            "prefab_name_vertical": "RankBonus_V",
+            "layer_name": "LoadRes",
+            "component": "RankBonus"
+        },
+        "OceanHeart": {
+            "bundle_name": "Skin_Halloween",
+            "prefab_name_horizontal": "OceanHeart",
+            "layer_name": "LoadRes",
+            "component": "OceanHeart"
+        },
+        "PuzzleEgg": {
+            "bundle_name": "Skin_Halloween",
+            "prefab_name_horizontal": "PuzzleEgg",
+            "layer_name": "LoadRes",
+            "component": "PuzzleEgg"
+        },
+        "DropEggNormal": {
+            "bundle_name": "Skin_Halloween",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggNormal",
+            "component": "DropEggNormal"
+        },
+        "DropEggClassic": {
+            "bundle_name": "Skin_Halloween",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggClassic",
+            "component": "DropEggClassic"
+        },
+        "DropEggLegend": {
+            "bundle_name": "Skin_Halloween",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggLegend",
+            "component": "DropEggLegend"
+        },
+        "PuzzleEggIconFlag": {
+            "bundle_name": "Skin_Halloween",
+            "prefab_name_horizontal": "PuzzleEggOther/IconFlag",
+            "component": "PuzzleEggIconFlag"
+        },
+        "ExtraFree": {
+            "bundle_name": "ExtraFree",
+            "prefab_name_horizontal": "ExtraFree",
+            "component": "ExtraFree"
+        },
+        "QuestSystem": {
+            "bundle_name": "QuestSystem",
+            "prefab_name_horizontal": "QuestSystem",
+            "layer_name": "LoadRes",
+            "component": "QuestSystem"
+        },
+        "LuckyShop": {
+            "bundle_name": "LuckyShop",
+            "prefab_name_horizontal": "LuckyShop",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "ReferralCode": {
+            "bundle_name": "ReferralCode",
+            "prefab_name_horizontal": "ReferralCode",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "WheelOfFun": {
+            "bundle_name": "WheelOfFun",
+            "prefab_name_horizontal": "Prefab/WheelTool",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "EmailBonus": {
+            "bundle_name": "EmailBonus",
+            "prefab_name_horizontal": "EmailBonus",
+            "layer_name": "LoadRes",
+            "component": ""
+        }
+    },
+    "thanksgiving": {
+        "LobbyMgr": [
+            "BuyBonusFlagMgr",
+            "DailyFree",
+            "DailyFreeIcon",
+            "ReferralCode",
+            "QuestSystem",
+            "EmailBonus"
+        ],
+        "Lobby": [
+            "Background",
+            "DownBar",
+            "TopBar",
+            "Profile",
+            "BulletinBoard",
+            "SessionBonusMgr",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "LuckyShop",
+            "WheelOfFun"
+        ],
+        "Game": [
+            "Profile",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "QuestSystem"
+        ],
+        "Slot": [
+            "SlotCommonUI"
+        ],
+        "Background": {
+            "bundle_name": "Skin_ThxGiv",
+            "prefab_name_horizontal": "Background",
+            "layer_name": "Background",
+            "component": ""
+        },
+        "DownBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DownBarMgr",
+            "prefab_name_vertical": "DownBarMgr",
+            "layer_name": "DownBar",
+            "component": "DownBar"
+        },
+        "TopBar": {
+            "bundle_name": "Skin_ThxGiv",
+            "prefab_name_horizontal": "TopBarMgr",
+            "layer_name": "TopBar",
+            "component": "TopBar"
+        },
+        "Profile": {
+            "bundle_name": "Profile",
+            "prefab_name_horizontal": "Profile",
+            "prefab_name_vertical": "ProfileVertical",
+            "layer_name": "Profile",
+            "component": "Profile"
+        },
+        "Purchase": {
+            "bundle_name": "Purchase",
+            "prefab_name_horizontal": "playgdPurchase",
+            "prefab_name_vertical": "playgdPurchaseVertical",
+            "layer_name": "Purchase",
+            "component": "Purchase"
+        },
+        "JPReward": {
+            "bundle_name": "JPReward",
+            "prefab_name_horizontal": "playgdJPReward",
+            "prefab_name_vertical": "playgdJPRewardVertical",
+            "layer_name": "JPReward",
+            "component": "JPReward"
+        },
+        "SystemBackground": {
+            "bundle_name": "SystemBackground",
+            "prefab_name_horizontal": "playgdSystemBackground",
+            "prefab_name_vertical": "playgdSystemBackgroundVertical",
+            "layer_name": "SystemBackground",
+            "component": "SystemBackground"
+        },
+        "SlotCommonUI": {
+            "bundle_name": "SlotCommonUI",
+            "prefab_name_horizontal": "playgdCommonRoot",
+            "prefab_name_vertical": "playgdCommonRootVertical",
+            "layer_name": "SlotCommonUI",
+            "component": "SlotCommonUI"
+        },
+        "BuyBonus": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonus",
+            "prefab_name_vertical": "playgdBuyBonus",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusTwo": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonusTwo",
+            "prefab_name_vertical": "playgdBuyBonusTwo_V",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusFlagMgr": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "BuyBonusFlagMgr",
+            "layer_name": "LoadRes",
+            "component": "BuyBonusFlagMgr"
+        },
+        "DailyFree": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFree",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "DailyFreeIcon": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFreeIcon",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "BulletinBoard": {
+            "bundle_name": "BulletinBoard",
+            "prefab_name_horizontal": "BulletinBoard",
+            "layer_name": "BulletinBoard",
+            "component": "BulletinBoard"
+        },
+        "SessionBonusMgr": {
+            "bundle_name": "SessionBonusMgr",
+            "prefab_name_horizontal": "SessionBonusMgr",
+            "layer_name": "SessionBonusMgr",
+            "component": "SessionBonusMgr"
+        },
+        "RankBonus": {
+            "bundle_name": "Skin_ThxGiv",
+            "prefab_name_horizontal": "RankBonus_H",
+            "prefab_name_vertical": "RankBonus_V",
+            "layer_name": "LoadRes",
+            "component": "RankBonus"
+        },
+        "OceanHeart": {
+            "bundle_name": "Skin_ThxGiv",
+            "prefab_name_horizontal": "OceanHeart",
+            "layer_name": "LoadRes",
+            "component": "OceanHeart"
+        },
+        "PuzzleEgg": {
+            "bundle_name": "Skin_ThxGiv",
+            "prefab_name_horizontal": "PuzzleEgg",
+            "layer_name": "LoadRes",
+            "component": "PuzzleEgg"
+        },
+        "DropEggNormal": {
+            "bundle_name": "Skin_ThxGiv",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggNormal",
+            "component": "DropEggNormal"
+        },
+        "DropEggClassic": {
+            "bundle_name": "Skin_ThxGiv",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggClassic",
+            "component": "DropEggClassic"
+        },
+        "DropEggLegend": {
+            "bundle_name": "Skin_ThxGiv",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggLegend",
+            "component": "DropEggLegend"
+        },
+        "PuzzleEggIconFlag": {
+            "bundle_name": "Skin_ThxGiv",
+            "prefab_name_horizontal": "PuzzleEggOther/IconFlag",
+            "component": "PuzzleEggIconFlag"
+        },
+        "ExtraFree": {
+            "bundle_name": "ExtraFree",
+            "prefab_name_horizontal": "ExtraFree",
+            "component": "ExtraFree"
+        },
+        "QuestSystem": {
+            "bundle_name": "QuestSystem",
+            "prefab_name_horizontal": "QuestSystem",
+            "layer_name": "LoadRes",
+            "component": "QuestSystem"
+        },
+        "LuckyShop": {
+            "bundle_name": "LuckyShop",
+            "prefab_name_horizontal": "LuckyShop",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "ReferralCode": {
+            "bundle_name": "ReferralCode",
+            "prefab_name_horizontal": "ReferralCode",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "WheelOfFun": {
+            "bundle_name": "WheelOfFun",
+            "prefab_name_horizontal": "Prefab/WheelTool",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "EmailBonus": {
+            "bundle_name": "EmailBonus",
+            "prefab_name_horizontal": "EmailBonus",
+            "layer_name": "LoadRes",
+            "component": ""
+        }
+    },
+    "xmas": {
+        "LobbyMgr": [
+            "BuyBonusFlagMgr",
+            "DailyFree",
+            "DailyFreeIcon",
+            "ReferralCode",
+            "QuestSystem",
+            "EmailBonus"
+        ],
+        "Lobby": [
+            "Background",
+            "DownBar",
+            "TopBar",
+            "Profile",
+            "BulletinBoard",
+            "SessionBonusMgr",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "LuckyShop",
+            "WheelOfFun"
+        ],
+        "Game": [
+            "Profile",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "QuestSystem"
+        ],
+        "Slot": [
+            "SlotCommonUI"
+        ],
+        "Background": {
+            "bundle_name": "Skin_Xmas",
+            "prefab_name_horizontal": "Background",
+            "layer_name": "Background",
+            "component": ""
+        },
+        "DownBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DownBarMgr",
+            "prefab_name_vertical": "DownBarMgr",
+            "layer_name": "DownBar",
+            "component": "DownBar"
+        },
+        "TopBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "TopBarMgr",
+            "layer_name": "TopBar",
+            "component": "TopBar"
+        },
+        "Profile": {
+            "bundle_name": "Profile",
+            "prefab_name_horizontal": "Profile",
+            "prefab_name_vertical": "ProfileVertical",
+            "layer_name": "Profile",
+            "component": "Profile"
+        },
+        "Purchase": {
+            "bundle_name": "Purchase",
+            "prefab_name_horizontal": "playgdPurchase",
+            "prefab_name_vertical": "playgdPurchaseVertical",
+            "layer_name": "Purchase",
+            "component": "Purchase"
+        },
+        "JPReward": {
+            "bundle_name": "JPReward",
+            "prefab_name_horizontal": "playgdJPReward",
+            "prefab_name_vertical": "playgdJPRewardVertical",
+            "layer_name": "JPReward",
+            "component": "JPReward"
+        },
+        "SystemBackground": {
+            "bundle_name": "SystemBackground",
+            "prefab_name_horizontal": "playgdSystemBackground",
+            "prefab_name_vertical": "playgdSystemBackgroundVertical",
+            "layer_name": "SystemBackground",
+            "component": "SystemBackground"
+        },
+        "SlotCommonUI": {
+            "bundle_name": "SlotCommonUI",
+            "prefab_name_horizontal": "playgdCommonRoot",
+            "prefab_name_vertical": "playgdCommonRootVertical",
+            "layer_name": "SlotCommonUI",
+            "component": "SlotCommonUI"
+        },
+        "BuyBonus": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonus",
+            "prefab_name_vertical": "playgdBuyBonus",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusTwo": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonusTwo",
+            "prefab_name_vertical": "playgdBuyBonusTwo_V",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusFlagMgr": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "BuyBonusFlagMgr",
+            "layer_name": "LoadRes",
+            "component": "BuyBonusFlagMgr"
+        },
+        "DailyFree": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFree",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "DailyFreeIcon": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFreeIcon",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "BulletinBoard": {
+            "bundle_name": "BulletinBoard",
+            "prefab_name_horizontal": "BulletinBoard",
+            "layer_name": "BulletinBoard",
+            "component": "BulletinBoard"
+        },
+        "SessionBonusMgr": {
+            "bundle_name": "SessionBonusMgr",
+            "prefab_name_horizontal": "SessionBonusMgr",
+            "layer_name": "SessionBonusMgr",
+            "component": "SessionBonusMgr"
+        },
+        "RankBonus": {
+            "bundle_name": "Skin_Xmas",
+            "prefab_name_horizontal": "RankBonus_H",
+            "prefab_name_vertical": "RankBonus_V",
+            "layer_name": "LoadRes",
+            "component": "RankBonus"
+        },
+        "OceanHeart": {
+            "bundle_name": "Skin_Xmas",
+            "prefab_name_horizontal": "OceanHeart",
+            "layer_name": "LoadRes",
+            "component": "OceanHeart"
+        },
+        "PuzzleEgg": {
+            "bundle_name": "Skin_Xmas",
+            "prefab_name_horizontal": "PuzzleEgg",
+            "layer_name": "LoadRes",
+            "component": "PuzzleEgg"
+        },
+        "DropEggNormal": {
+            "bundle_name": "Skin_Xmas",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggNormal",
+            "component": "DropEggNormal"
+        },
+        "DropEggClassic": {
+            "bundle_name": "Skin_Xmas",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggClassic",
+            "component": "DropEggClassic"
+        },
+        "DropEggLegend": {
+            "bundle_name": "Skin_Xmas",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggLegend",
+            "component": "DropEggLegend"
+        },
+        "PuzzleEggIconFlag": {
+            "bundle_name": "Skin_Xmas",
+            "prefab_name_horizontal": "PuzzleEggOther/IconFlag",
+            "component": "PuzzleEggIconFlag"
+        },
+        "ExtraFree": {
+            "bundle_name": "ExtraFree",
+            "prefab_name_horizontal": "ExtraFree",
+            "component": "ExtraFree"
+        },
+        "QuestSystem": {
+            "bundle_name": "QuestSystem",
+            "prefab_name_horizontal": "QuestSystem",
+            "layer_name": "LoadRes",
+            "component": "QuestSystem"
+        },
+        "LuckyShop": {
+            "bundle_name": "LuckyShop",
+            "prefab_name_horizontal": "LuckyShop",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "ReferralCode": {
+            "bundle_name": "ReferralCode",
+            "prefab_name_horizontal": "ReferralCode",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "WheelOfFun": {
+            "bundle_name": "WheelOfFun",
+            "prefab_name_horizontal": "Prefab/WheelTool",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "EmailBonus": {
+            "bundle_name": "EmailBonus",
+            "prefab_name_horizontal": "EmailBonus",
+            "layer_name": "LoadRes",
+            "component": ""
+        }
+    },
+    "newyear": {
+        "LobbyMgr": [
+            "BuyBonusFlagMgr",
+            "DailyFree",
+            "DailyFreeIcon",
+            "ReferralCode",
+            "QuestSystem",
+            "EmailBonus"
+        ],
+        "Lobby": [
+            "Background",
+            "DownBar",
+            "TopBar",
+            "Profile",
+            "BulletinBoard",
+            "SessionBonusMgr",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "LuckyShop",
+            "WheelOfFun"
+        ],
+        "Game": [
+            "Profile",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "QuestSystem"
+        ],
+        "Slot": [
+            "SlotCommonUI"
+        ],
+        "Background": {
+            "bundle_name": "Skin_NewYear",
+            "prefab_name_horizontal": "Background",
+            "layer_name": "Background",
+            "component": ""
+        },
+        "DownBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DownBarMgr",
+            "prefab_name_vertical": "DownBarMgr",
+            "layer_name": "DownBar",
+            "component": "DownBar"
+        },
+        "TopBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "TopBarMgr",
+            "layer_name": "TopBar",
+            "component": "TopBar"
+        },
+        "Profile": {
+            "bundle_name": "Profile",
+            "prefab_name_horizontal": "Profile",
+            "prefab_name_vertical": "ProfileVertical",
+            "layer_name": "Profile",
+            "component": "Profile"
+        },
+        "Purchase": {
+            "bundle_name": "Purchase",
+            "prefab_name_horizontal": "playgdPurchase",
+            "prefab_name_vertical": "playgdPurchaseVertical",
+            "layer_name": "Purchase",
+            "component": "Purchase"
+        },
+        "JPReward": {
+            "bundle_name": "JPReward",
+            "prefab_name_horizontal": "playgdJPReward",
+            "prefab_name_vertical": "playgdJPRewardVertical",
+            "layer_name": "JPReward",
+            "component": "JPReward"
+        },
+        "SystemBackground": {
+            "bundle_name": "SystemBackground",
+            "prefab_name_horizontal": "playgdSystemBackground",
+            "prefab_name_vertical": "playgdSystemBackgroundVertical",
+            "layer_name": "SystemBackground",
+            "component": "SystemBackground"
+        },
+        "SlotCommonUI": {
+            "bundle_name": "SlotCommonUI",
+            "prefab_name_horizontal": "playgdCommonRoot",
+            "prefab_name_vertical": "playgdCommonRootVertical",
+            "layer_name": "SlotCommonUI",
+            "component": "SlotCommonUI"
+        },
+        "BuyBonus": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonus",
+            "prefab_name_vertical": "playgdBuyBonus",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusTwo": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonusTwo",
+            "prefab_name_vertical": "playgdBuyBonusTwo_V",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusFlagMgr": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "BuyBonusFlagMgr",
+            "layer_name": "LoadRes",
+            "component": "BuyBonusFlagMgr"
+        },
+        "DailyFree": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFree",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "DailyFreeIcon": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFreeIcon",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "BulletinBoard": {
+            "bundle_name": "BulletinBoard",
+            "prefab_name_horizontal": "BulletinBoard",
+            "layer_name": "BulletinBoard",
+            "component": "BulletinBoard"
+        },
+        "SessionBonusMgr": {
+            "bundle_name": "SessionBonusMgr",
+            "prefab_name_horizontal": "SessionBonusMgr",
+            "layer_name": "SessionBonusMgr",
+            "component": "SessionBonusMgr"
+        },
+        "RankBonus": {
+            "bundle_name": "Skin_NewYear",
+            "prefab_name_horizontal": "RankBonus_H",
+            "prefab_name_vertical": "RankBonus_V",
+            "layer_name": "LoadRes",
+            "component": "RankBonus"
+        },
+        "OceanHeart": {
+            "bundle_name": "Skin_NewYear",
+            "prefab_name_horizontal": "OceanHeart",
+            "layer_name": "LoadRes",
+            "component": "OceanHeart"
+        },
+        "PuzzleEgg": {
+            "bundle_name": "Skin_NewYear",
+            "prefab_name_horizontal": "PuzzleEgg",
+            "layer_name": "LoadRes",
+            "component": "PuzzleEgg"
+        },
+        "DropEggNormal": {
+            "bundle_name": "Skin_NewYear",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggNormal",
+            "component": "DropEggNormal"
+        },
+        "DropEggClassic": {
+            "bundle_name": "Skin_NewYear",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggClassic",
+            "component": "DropEggClassic"
+        },
+        "DropEggLegend": {
+            "bundle_name": "Skin_NewYear",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggLegend",
+            "component": "DropEggLegend"
+        },
+        "PuzzleEggIconFlag": {
+            "bundle_name": "Skin_NewYear",
+            "prefab_name_horizontal": "PuzzleEggOther/IconFlag",
+            "component": "PuzzleEggIconFlag"
+        },
+        "ExtraFree": {
+            "bundle_name": "ExtraFree",
+            "prefab_name_horizontal": "ExtraFree",
+            "component": "ExtraFree"
+        },
+        "QuestSystem": {
+            "bundle_name": "QuestSystem",
+            "prefab_name_horizontal": "QuestSystem",
+            "layer_name": "LoadRes",
+            "component": "QuestSystem"
+        },
+        "LuckyShop": {
+            "bundle_name": "LuckyShop",
+            "prefab_name_horizontal": "LuckyShop",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "ReferralCode": {
+            "bundle_name": "ReferralCode",
+            "prefab_name_horizontal": "ReferralCode",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "WheelOfFun": {
+            "bundle_name": "WheelOfFun",
+            "prefab_name_horizontal": "Prefab/WheelTool",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "EmailBonus": {
+            "bundle_name": "EmailBonus",
+            "prefab_name_horizontal": "EmailBonus",
+            "layer_name": "LoadRes",
+            "component": ""
+        }
+    },
+    "anniversary": {
+        "LobbyMgr": [
+            "BuyBonusFlagMgr",
+            "DailyFree",
+            "DailyFreeIcon",
+            "ReferralCode",
+            "QuestSystem",
+            "EmailBonus"
+        ],
+        "Lobby": [
+            "Background",
+            "DownBar",
+            "TopBar",
+            "Profile",
+            "BulletinBoard",
+            "SessionBonusMgr",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "LuckyShop",
+            "WheelOfFun"
+        ],
+        "Game": [
+            "Profile",
+            "Purchase",
+            "JPReward",
+            "SystemBackground",
+            "QuestSystem"
+        ],
+        "Slot": [
+            "SlotCommonUI"
+        ],
+        "Background": {
+            "bundle_name": "Skin_Ann",
+            "prefab_name_horizontal": "Background",
+            "layer_name": "Background",
+            "component": ""
+        },
+        "DownBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DownBarMgr",
+            "prefab_name_vertical": "DownBarMgr",
+            "layer_name": "DownBar",
+            "component": "DownBar"
+        },
+        "TopBar": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "TopBarMgr",
+            "layer_name": "TopBar",
+            "component": "TopBar"
+        },
+        "Profile": {
+            "bundle_name": "Profile",
+            "prefab_name_horizontal": "Profile",
+            "prefab_name_vertical": "ProfileVertical",
+            "layer_name": "Profile",
+            "component": "Profile"
+        },
+        "Purchase": {
+            "bundle_name": "Purchase",
+            "prefab_name_horizontal": "playgdPurchase",
+            "prefab_name_vertical": "playgdPurchaseVertical",
+            "layer_name": "Purchase",
+            "component": "Purchase"
+        },
+        "JPReward": {
+            "bundle_name": "JPReward",
+            "prefab_name_horizontal": "playgdJPReward",
+            "prefab_name_vertical": "playgdJPRewardVertical",
+            "layer_name": "JPReward",
+            "component": "JPReward"
+        },
+        "SystemBackground": {
+            "bundle_name": "SystemBackground",
+            "prefab_name_horizontal": "playgdSystemBackground",
+            "prefab_name_vertical": "playgdSystemBackgroundVertical",
+            "layer_name": "SystemBackground",
+            "component": "SystemBackground"
+        },
+        "SlotCommonUI": {
+            "bundle_name": "SlotCommonUI",
+            "prefab_name_horizontal": "playgdCommonRoot",
+            "prefab_name_vertical": "playgdCommonRootVertical",
+            "layer_name": "SlotCommonUI",
+            "component": "SlotCommonUI"
+        },
+        "BuyBonus": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonus",
+            "prefab_name_vertical": "playgdBuyBonus",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusTwo": {
+            "bundle_name": "BuyBonus",
+            "prefab_name_horizontal": "playgdBuyBonusTwo",
+            "prefab_name_vertical": "playgdBuyBonusTwo_V",
+            "layer_name": "BuyBonus",
+            "component": "BuyBonus"
+        },
+        "BuyBonusFlagMgr": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "BuyBonusFlagMgr",
+            "layer_name": "LoadRes",
+            "component": "BuyBonusFlagMgr"
+        },
+        "DailyFree": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFree",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "DailyFreeIcon": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "DailyFreeIcon",
+            "layer_name": "DailyFree",
+            "component": ""
+        },
+        "BulletinBoard": {
+            "bundle_name": "BulletinBoard",
+            "prefab_name_horizontal": "BulletinBoard",
+            "layer_name": "BulletinBoard",
+            "component": "BulletinBoard"
+        },
+        "SessionBonusMgr": {
+            "bundle_name": "SessionBonusMgr",
+            "prefab_name_horizontal": "SessionBonusMgr",
+            "layer_name": "SessionBonusMgr",
+            "component": "SessionBonusMgr"
+        },
+        "RankBonus": {
+            "bundle_name": "Skin_Ann",
+            "prefab_name_horizontal": "RankBonus_H",
+            "prefab_name_vertical": "RankBonus_V",
+            "layer_name": "LoadRes",
+            "component": "RankBonus"
+        },
+        "OceanHeart": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "OceanHeart",
+            "layer_name": "LoadRes",
+            "component": "OceanHeart"
+        },
+        "PuzzleEgg": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "PuzzleEgg",
+            "layer_name": "LoadRes",
+            "component": "PuzzleEgg"
+        },
+        "DropEggNormal": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggNormal",
+            "component": "DropEggNormal"
+        },
+        "DropEggClassic": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggClassic",
+            "component": "DropEggClassic"
+        },
+        "DropEggLegend": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "PuzzleEggOther/DropEggLegend",
+            "component": "DropEggLegend"
+        },
+        "PuzzleEggIconFlag": {
+            "bundle_name": "Skin_Default",
+            "prefab_name_horizontal": "PuzzleEggOther/IconFlag",
+            "component": "PuzzleEggIconFlag"
+        },
+        "ExtraFree": {
+            "bundle_name": "ExtraFree",
+            "prefab_name_horizontal": "ExtraFree",
+            "component": "ExtraFree"
+        },
+        "QuestSystem": {
+            "bundle_name": "QuestSystem",
+            "prefab_name_horizontal": "QuestSystem",
+            "layer_name": "LoadRes",
+            "component": "QuestSystem"
+        },
+        "LuckyShop": {
+            "bundle_name": "LuckyShop",
+            "prefab_name_horizontal": "LuckyShop",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "ReferralCode": {
+            "bundle_name": "ReferralCode",
+            "prefab_name_horizontal": "ReferralCode",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "WheelOfFun": {
+            "bundle_name": "WheelOfFun",
+            "prefab_name_horizontal": "Prefab/WheelTool",
+            "layer_name": "LoadRes",
+            "component": ""
+        },
+        "EmailBonus": {
+            "bundle_name": "EmailBonus",
+            "prefab_name_horizontal": "EmailBonus",
+            "layer_name": "LoadRes",
+            "component": ""
+        }
+    }
+}

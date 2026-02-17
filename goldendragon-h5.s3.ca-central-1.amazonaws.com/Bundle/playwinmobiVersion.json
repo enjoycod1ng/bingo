@@ -1,0 +1,332 @@
+{
+  "PreDownload": {
+    "Common": [
+      "Common"
+    ],
+    "Lobby": [
+      "BulletinBoard"
+    ],
+    "GameFeature": {
+      "FishBattleShip": {
+        "BundleName": "BattleShipOccupied",
+        "InLobby": true,
+        "InGame": true
+      }
+    }
+  },
+  "Common": {
+    "Version": "4170.0",
+    "VersionDEV": "4170.0"
+  },
+  "BulletinBoard": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/",
+    "MainPrefab": "BulletinBoard"
+  },
+  "FishHunter": {
+    "Version": "18575.0",
+    "VersionDEV": "18575.0"
+  },
+  "FishHunterOptional": {
+    "Version": "17648.2",
+    "VersionDEV": "17648.2"
+  },
+  "FishHunterAladdin": {
+    "Dependency": [
+      "FishHunter",
+      "FishHunterOptional"
+    ],
+    "Version": "17648.2",
+    "VersionDEV": "17648.2"
+  },
+  "FishHunterGhost": {
+    "Dependency": [
+      "FishHunter",
+      "FishHunterOptional"
+    ],
+    "Version": "17648.2",
+    "VersionDEV": "17648.2"
+  },
+  "FishFortuneKings": {
+    "Dependency": [
+      "FishHunter",
+      "FishHunterOptional"
+    ],
+    "Version": "18575.0",
+    "VersionDEV": "18575.0"
+  },
+  "FishFortuneKingsLite": {
+    "Dependency": [
+      "FishHunter",
+      "FishHunterOptional",
+      "FishFortuneKings"
+    ],
+    "Version": "18575.0",
+    "VersionDEV": "18575.0"
+  },
+  "FishHunterKingKong": {
+    "Dependency": [
+      "FishHunter",
+      "FishHunterOptional"
+    ],
+    "Version": "17648.2",
+    "VersionDEV": "17648.2"
+  },
+  "FishHunterLuckyShamrock": {
+    "Dependency": [
+      "FishHunter",
+      "FishHunterOptional"
+    ],
+    "Version": "17648.2",
+    "VersionDEV": "17648.2"
+  },
+  "FishHunterThunderDragon": {
+    "Dependency": [
+      "FishHunter",
+      "FishHunterOptional"
+    ],
+    "Version": "17648.2",
+    "VersionDEV": "17648.2"
+  },
+  "MonstersFrenzy": {
+    "Dependency": [
+      "FishHunter",
+      "FishHunterOptional"
+    ],
+    "Version": "17648.2",
+    "VersionDEV": "17648.2"
+  },
+  "FishBattleShip": {
+    "Dependency": [
+      "FishHunter",
+      "FishHunterOptional"
+    ],
+    "Version": "17648.2",
+    "VersionDEV": "17648.2"
+  },
+  "FishKingOfCrab": {
+    "Dependency": [
+      "FishHunter",
+      "FishHunterOptional"
+    ],
+    "Version": "17648.2",
+    "VersionDEV": "17648.2"
+  },
+  "FishCircus": {
+    "Dependency": [
+      "FishHunter",
+      "FishHunterOptional"
+    ],
+    "Version": "17648.2",
+    "VersionDEV": "17648.2"
+  },
+  "FishGolden": {
+    "Dependency": [
+      "FishHunter",
+      "FishHunterOptional"
+    ],
+    "Version": "17648.2",
+    "VersionDEV": "17648.2"
+  },
+  "BattleShipOccupied": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "",
+    "MainPrefab": "BattleShipOccupiedUI"
+  },
+  "Avatar": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0"
+  },
+  "SquareGameIcon": {
+    "Version": "4283.1",
+    "VersionDEV": "4283.1"
+  },
+  "Profile": {
+    "Dependency": [
+      "Avatar",
+      "SquareGameIcon"
+    ],
+    "Version": "4278.1",
+    "VersionDEV": "4278.1",
+    "path": "Prefabs/",
+    "MainPrefab": "Profile"
+  },
+  "GameCloseTip": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "SessionBonusMgr": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "SessionBonus_7Day": {
+    "Version": "4278.0",
+    "VersionDEV": "4278.0",
+    "path": "Prefabs/",
+    "MainPrefab": "SessionBonus_7Day"
+  },
+  "JPReward": {
+    "Dependency": [
+      "Common"
+    ],
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "SystemBackground": {
+    "Dependency": [
+      "Common"
+    ],
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/",
+    "MainPrefab": "playgdSystemBackground"
+  },
+  "SlotCommonUI": {
+    "Version": "16274.0",
+    "VersionDEV": "16274.0",
+    "path": "Prefabs/"
+  },
+  "Purchase": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "BuyBonus": {
+    "Version": "16768.0",
+    "VersionDEV": "16768.0",
+    "path": "Prefabs/"
+  },
+  "DailyFree": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "ExtraFree": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefab/"
+  },
+  "QuestSystem": {
+    "Version": "4170.0",
+    "VersionDEV": "4170.0",
+    "path": "Prefabs/",
+    "MainPrefab": "QuestSystem"
+  },
+  "LuckyScratch": {
+    "Version": "4170.0",
+    "VersionDEV": "4170.0",
+    "path": "Prefabs/",
+    "MainPrefab": "LuckyScratch"
+  },
+  "LuckyShop": {
+    "Dependency": [
+      "Common"
+    ],
+    "Version": "4206.0",
+    "VersionDEV": "4206.0",
+    "path": "Prefabs/",
+    "MainPrefab": "LuckyShop"
+  },
+  "LuckyWheel": {
+    "Dependency": [
+      "Common"
+    ],
+    "Version": "4170.0",
+    "VersionDEV": "4170.0",
+    "path": "Prefabs/",
+    "MainPrefab": "LuckyWheel"
+  },
+  "WheelOfFun": {
+    "Dependency": [
+      "Common"
+    ],
+    "Version": "4181.1",
+    "VersionDEV": "4181.1",
+    "path": ""
+  },
+  "ReferralCode": {
+    "Version": "4181.0",
+    "VersionDEV": "4181.0",
+    "path": "Prefabs/",
+    "MainPrefab": "ReferralCode"
+  },
+  "EmailBonus": {
+    "Version": "4291.0",
+    "VersionDEV": "4291.0",
+    "path": "Prefabs/",
+    "MainPrefab": "EmailBonus"
+  },
+  "Skin_Default": {
+    "Dependency": [
+      "DailyFree"
+    ],
+    "Version": "m4398.0",
+    "VersionDEV": "m4398.0",
+    "path": "Prefabs/"
+  },
+  "Skin_Patrick": {
+    "Version": "m4260.0",
+    "VersionDEV": "m4260.0",
+    "path": "Prefabs/"
+  },
+  "Skin_Easter": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "Skin_Memorial": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "Skin_Father": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "Skin_74": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "Skin_Labor": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "Skin_Halloween": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "Skin_ThxGiv": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "Skin_Xmas": {
+    "Version": "m4104.0",
+    "VersionDEV": "m4104.0",
+    "path": "Prefabs/"
+  },
+  "Skin_NewYear": {
+    "Version": "m4136.0",
+    "VersionDEV": "m4136.0",
+    "path": "Prefabs/"
+  },
+  "Skin_Ann": {
+    "Version": "m4166.0",
+    "VersionDEV": "m4166.0",
+    "path": "Prefabs/"
+  },
+  "AccountPage": {
+    "Version": "m4370.1",
+    "VersionDEV": "m4370.1",
+    "path": "Prefabs/"
+  }
+}

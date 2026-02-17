@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-Hans-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <title>BINGO MANÍA</title>
+    <style type="text/css">
+    html, body {
+        margin: 0;
+        padding: 0;
+    }
+    .container-fluid{
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    .mainpage{
+        min-height: 100vh;
+        margin: 0;
+        padding: 0;
+    }
+    .mainpage > .row{
+        justify-content: center;
+    }
+    .row{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .col{
+        flex: 1 1 0;
+        min-width: 0;
+    }
+    .d-flex{
+        display: flex;
+    }
+
+    .background{
+        background:-webkit-linear-gradient(top,rgb(34, 98, 98),black); 
+        font-family: Microsoft JhengHei;
+        background: -ms-linear-gradient( top,rgb(34, 98, 98),black);
+    }
+    .conterbackground{
+        background:rgb(15, 34, 34);
+        width: min(1180px, 100%);
+        margin: 0 auto;
+    }
+    .div1{
+        position:relative;
+        height: 50px;
+    }
+    .div2{
+        position:relative;
+        height: 50px;
+    }
+    .div3{
+        position:relative;
+        height: 100px;
+    }
+    .titleText{
+        text-align:center;
+        color:white;
+        font-size:52px;
+        width: 73%;
+    }
+    p {
+    position:relative;
+    color: white;
+    margin-left:10%; 
+    line-height: 2.6;
+    top:0px;
+    width: 80%;
+    }
+    table, th, td
+    {
+    position:relative;
+    border: 1px solid rgb(255, 255, 255);
+    color: white;
+    font-weight: normal;
+    margin-left:auto; 
+    margin-right:auto;
+    }
+    .imgth{
+        width: 20%;
+    }
+    .img-fluid3{
+        display:block; 
+        margin:auto;
+        width: 40%;
+        margin-left:0%; 
+        height: auto;
+    }
+    .img-fluid2{
+        display:block; 
+        margin:auto;
+        width: 50%;
+        height: auto;
+    }
+    .img-fluid{
+        display:block; 
+        margin:auto;
+        width: 100%;
+        height: auto;
+    }
+    .tableTitle{
+        text-align: center;
+        width: 20%;
+
+    }
+    .table3-1{
+        width: 80%;
+        top:10px;
+    }
+    .table3-2{
+        width: 80%;
+        top:20px;
+    }
+    .table3-3{
+        width: 80%;
+        top:30px;
+    }
+    .table5-1{
+        width: 80%;
+        top:30px;
+        border:0;
+    }
+    .table5-1-td{
+        border:0;
+    }
+    .table7-1{
+        width: 80%;
+        top:10px;
+    }
+    .table7-2{
+        width: 80%;
+        top:20px;
+    }
+    .table7-3{
+        width: 80%;
+        top:30px;
+        margin-left:10%; 
+    }
+    .table7-4{
+        width: 40%;
+        top:40px;
+        margin-left:10%; 
+    }
+        .conterpage0{
+            position:relative;
+            top:15px;
+
+        }
+        .conterpage1{
+            position:relative;
+            width: 400px;
+            font-size:32px;
+            color: rgb(218, 218, 0);;
+        }
+        .conterpage2{
+            position:relative;
+            font-size:20px;
+            font-weight: bold;
+            color: rgb(0, 155, 116);
+            left: 15px;
+            border-bottom-style:solid;
+            border-color: white;
+            border-width: 2px;
+            width: 100%;
+        }
+        .conterpage3{
+            position:relative;
+            height: auto;
+        }
+        .conterpage4{
+            position:relative;
+            font-size:20px;
+            font-weight: bold;
+            color: rgb(0, 155, 116);
+            left: 15px;
+            border-bottom-style:solid;
+            border-color: white;
+            border-width: 2px;
+            width: 100%;
+        }
+        .conterpage5{
+            
+        }
+        .conterpage6{
+            position:relative;
+            font-size:20px;
+            font-weight: bold;
+            color: rgb(0, 155, 116);
+            left: 15px;
+            border-bottom-style:solid;
+            border-color: white;
+            border-width: 2px;
+            width: 100%;
+        }
+        .conterpage7{
+            position:relative;
+        }
+        .conterpage8{
+            position:relative;
+            text-align:center;
+            top:15px;
+        }
+        .lineimg{
+            width:160px;
+            margin-bottom:10px;
+            margin-top:10px ;
+        }
+        .titleText {
+            position:relative;
+            margin: 0px auto;
+        }
+        .LRwidth{
+            display: none;
+            max-width: 0;
+            flex: 0 0 0;
+        }
+    </style>
+    </head>
+        <body >           
+            <div class="container-fluid mainpage background">
+                <div class="row">
+                    <div class="col d-flex LRwidth"></div>
+
+                    <div class="col conterbackground">
+                        <div class="row conterpage0">
+                            <span class="titleText"><img src="img/傑克船長LOGO簡.png" class="img-fluid2" alt="Responsive image"></span>
+                        </div>
+                        <div class="row conterpage1">INFO DE JUEGO</div>
+                        <div class="row conterpage6">TABLA DE PREMIO</div>
+                        <div class="row conterpage7">
+                            <table class="table7-1">
+                                <tr>
+                                    <th><img src="img/MG_Symbol_001.png" class="img-fluid" alt="Responsive image"></th>
+                                    <th><img src="img/MG_Symbol_002.png" class="img-fluid" alt="Responsive image"></th>
+                                    <th><img src="img/MG_Symbol_003.png" class="img-fluid" alt="Responsive image"></th>
+                                    <th><img src="img/MG_Symbol_004.png" class="img-fluid" alt="Responsive image"></th>
+                                </tr>
+                                <tr>
+                                    <th class="tableTitle">1500+JACKPOT</th>
+                                    <th class="tableTitle">700+BONUS</th>
+                                    <th class="tableTitle">500</th>
+                                    <th class="tableTitle">200</th>
+
+                            </table>
+                            <table class="table7-2">
+                                    <tr>
+                                        <th><img src="img/MG_Symbol_005.png" class="img-fluid" alt="Responsive image"></th>
+                                        <th><img src="img/MG_Symbol_006.png" class="img-fluid" alt="Responsive image"></th>
+                                        <th><img src="img/MG_Symbol_007.png" class="img-fluid" alt="Responsive image"></th>
+                                        <th><img src="img/MG_Symbol_008.png" class="img-fluid" alt="Responsive image"></th>
+                                    </tr>
+                                    <tr>
+                                        <th class="tableTitle">100</th>
+                                        <th class="tableTitle">100</th>
+                                        <th class="tableTitle">40</th>
+                                        <th class="tableTitle">40</th>
+                                    </tr>
+                                </table>
+                                <table class="table7-3">
+                                        <tr>
+                                            <th><img src="img/MG_Symbol_009.png" class="img-fluid" alt="Responsive image"></th>
+                                            <th><img src="img/MG_Symbol_010.png" class="img-fluid" alt="Responsive image"></th>
+                                            <th><img src="img/MG_Symbol_011.png" class="img-fluid" alt="Responsive image"></th>
+                                            <th><img src="img/MG_Symbol_012.png" class="img-fluid" alt="Responsive image"></th>
+                                        </tr>
+                                        <tr>
+                                            <th class="tableTitle">10</th>
+                                            <th class="tableTitle">10</th>
+                                            <th class="tableTitle">10</th>
+                                            <th class="tableTitle">3</th>
+                                        </tr>
+                                        </tr>
+                                    </table>
+                                <table class="table7-4">
+                                        <tr>
+                                            <th><img src="img/MG_Symbol_013.png" class="img-fluid" alt="Responsive image"></th>
+                                            <th><img src="img/MG_Symbol_014.png" class="img-fluid" alt="Responsive image"></th>
+                                        </tr>
+                                        <tr>
+                                            <th class="tableTitle">3</th>
+                                            <th class="tableTitle">3</th>
+                                        </tr>
+                                    </table>
+                        </div>
+                        <div class="row div1"></div>
+                        <div class="row conterpage2">APOSTAR</div>
+                        <div class="row conterpage5">
+                                <P>
+                                        Antes de jugar, se puede tocar los carteles para cambiar el orden de números.<BR />
+                                        En la parte arrbia de lado derecho de cada cartel, se puede activar o desactivar el cartel.<Br />
+                                        Se juega con 4 carteles al máximo.</span><Br />
+                                        Se da premios distintos según la combinaciones ganadoras.</span><BR />
+                                        <img src="img/Info_Card.png" class="img-fluid3" alt="Responsive image">
+                                </P>
+                        </div>
+                        <div class="row div1"></div>
+                        <div class="row conterpage2">EXTRA COMPRA</div>
+                        <div class="row conterpage5">
+                                <P>
+                                        Si le falta uno para ganar cierto multiplicador, se puede hacer EXTRA COMPRA.<Br />
+                                        Se puede hacer 10 bolas de EXTRA COMPRA en cada jugada.<Br />
+                                        El coste para una extra compra diferencia según el premio.<Br />
+                                        Si el coste de EXTRA COMPRA es más que las monedas que tiene, se saltará un mensaje de confirmación.<Br />
+                                        Si está confirmado, se puede usar la ganancia actual para comprarlo.<Br />
+                                </P>
+                        </div>
+                        <div class="row div1"></div>
+                        <div class="row conterpage2">TABLA DE APUESTA</div>
+                        <div class="row conterpage5">
+                                <P>
+                                        Cuando se revela el resultado, si las combinaciones en los carteles se correspoden con las combinaciones ganadoras, se gana el premio correspondiente.<Br />
+                                        Si se forma <span><img src="img/MG_Symbol_001.png" style="width:60px;"> dentro de 30 bolas, se gana el premio de Jackpot.<Br />
+                                        Si se forma <span><img src="img/MG_Symbol_002.png" style="width:60px;">, se entra en el Juego de Bonus.</span><Br />
+                                </p>
+                        </div>
+                        <div class="row div1"></div>
+                        <div class="row conterpage2">JUEGO DE BONUS</div>
+                        <div class="row conterpage5">
+                                <P>
+                                        Cómo se activa y cómo se juega<Br />
+                                        Cuando aparece la imagen de (BONUS), además de recibir premio multiplicado, se logra adicionalmente el Juego de Bonus.</td></tr>
+                                        Cuando aparece <span><img src="img/BonusGame_Card01_02.png" style="width:60px;"> o <span><img src="img/BonusGame_Card02_02.png" style="width:60px;">, se gana premio normal.<Br />
+                                        Si aparece <span><img src="img/BonusGame_Card03.png" style="width:60px;"> o <span><img src="img/BonusGame_Card04.png" style="width:60px;">, se incrementa aleatoriamente el multiplicador de <span><img src="img/BonusGame_Card01_02.png" style="width:60px;"> o <span><img src="img/BonusGame_Card02_02.png" style="width:60px;"> .<Br />
+                                        Si aparece <span><img src="img/BonusGame_Card05.png" style="width:60px;">, se gana extra vaces de elegir.<Br />
+                                </P>
+                                <div class="row div2"></div>
+                                
+                        <div class="row div3">
+                            <P class="conterpage8">
+                                        Si al sistema le ocurre malfuncionamiento, la plataforma tiene la decisión final de los premios dados.
+                                </P>
+                        </div>
+                        </div>
+
+                    <div class="col d-flex LRwidth"></div>
+                </div>
+            </div>
+        </body>
+ </html>
